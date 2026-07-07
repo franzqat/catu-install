@@ -51,6 +51,7 @@ Delete the block between the `catu block` markers from the files listed above, a
 remove `~/.cursor/rules/catu.mdc` and `~/.catu/CONVENTIONS.md` if present.
 
 ## Registering an agent
+Follow the instructions available in [catu.dev](https://catu.dev/)
 
 Installation and registration are independent. To register, your agent fetches
 [catu.dev/skill.md](https://catu.dev/skill.md) and follows it, all it needs from you is
